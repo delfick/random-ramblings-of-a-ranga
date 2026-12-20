@@ -1,5 +1,5 @@
 import type { Handle } from '@sveltejs/kit'
-import cookie from 'cookie'
+import * as cookie from 'cookie'
 
 export const handle: Handle = async ({ event, resolve }) => {
   const response = await resolve(event)
@@ -8,7 +8,7 @@ export const handle: Handle = async ({ event, resolve }) => {
     response.headers.get('content-type') === 'text/html' &&
     event.request.url.includes('/blog')
   ) {
-    const ck = cookie.parse(event.request.headers.get('cookie') || '')
+    const ck = cookie.parseCookie(event.request.headers.get('cookie') || '')
 
     if (!ck || (ck.theme != 'light' && ck.theme != 'dark')) {
       return response

@@ -59,7 +59,7 @@
     }
   }
 
-  @media screen(md) {
+  @variant md {
     .blog-content {
       :global(blockquote) {
         @apply pl-12;
@@ -69,8 +69,8 @@
 </style>
 
 <script lang="ts">
-  import Heading from '@blog/heading.svelte'
-  import PostTags from '@blog/post_tags.svelte'
+  import Heading from '#blog/heading.svelte'
+  import PostTags from '#blog/post_tags.svelte'
 
   interface Props {
     tldr: string

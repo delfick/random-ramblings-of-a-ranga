@@ -1,7 +1,7 @@
 import type { RequestHandler } from './$types'
-import type { Post } from '@blog/meta'
-import { getter } from '@blog/posts'
-import type { Module } from '@blog/posts'
+import type { Post } from '#blog/meta'
+import { getter } from '#blog/posts.ts'
+import type { Module } from '#blog/posts.svelte'
 import RSS from 'rss'
 
 export const GET: RequestHandler = async () => {

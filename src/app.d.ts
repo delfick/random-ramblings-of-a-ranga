@@ -1,5 +1,5 @@
 /// <reference types="@sveltejs/kit" />
-import type { Post, Meta } from '@blog/meta'
+import type { Post, Meta } from '#blog/meta'
 
 declare namespace App {
   interface Locals {}

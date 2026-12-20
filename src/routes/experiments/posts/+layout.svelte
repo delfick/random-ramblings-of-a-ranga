@@ -59,7 +59,7 @@
     }
   }
 
-  @media screen(md) {
+  @variant md {
     .experiment-content {
       :global(blockquote) {
         @apply pl-12;
@@ -69,9 +69,9 @@
 </style>
 
 <script lang="ts">
-  import Heading from '@blog/heading.svelte'
-  import { meta as m } from '@blog/meta'
-  import PostTags from '@blog/post_tags.svelte'
+  import Heading from '#blog/heading.svelte'
+  import { meta as m } from '#blog/meta'
+  import PostTags from '#blog/post_tags.svelte'
   interface Props {
     children?: import('svelte').Snippet
     data: any

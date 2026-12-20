@@ -1,7 +1,7 @@
 <script lang="ts">
-  import Python from '@app/prism/python.svelte'
-  import Note from '@blog/note.svelte'
-  import Quote from '@blog/quote.svelte'
+  import Python from '#app/prism/python.svelte'
+  import Note from '#blog/note.svelte'
+  import Quote from '#blog/quote.svelte'
 </script>
 
 <p>
@@ -682,8 +682,8 @@ def get_some_instance() -> MyProtocol:
   Protocol is a static time concept rather than a run time concept.
 </p>
 
-<Note
-  >I think it's an anti-pattern to instead check that we've imported a specific class type
+<Note>
+  I think it's an anti-pattern to instead check that we've imported a specific class type
   like the following for the same reasons that it's a good idea to split the shape of an
   object from how that object is created.
 
@@ -788,8 +788,10 @@ def add_to_collection(item: T_Item, collection: T_MyCollection[T_Item]) -> None:
 
 <p>
   This looks intuitive and I'd certainly love to have that, but <a
-    href="https://github.com/python/typing/issues/548">mypy doesn't support it</a
+    href="https://github.com/python/typing/issues/548"
   >
+    mypy doesn't support it
+  </a>
 </p>
 
 <p>
@@ -828,12 +830,12 @@ T_MyCollection = TypeVar("T_MyCollection", bound="MyCollection[Any]")
   having to do some dodgy casts to depend on that extra method.
 </p>
 
-<Note
-  >In mypy <mark>object</mark> and <mark>Any</mark> are both wildcards but
+<Note>
+  In mypy <mark>object</mark> and <mark>Any</mark> are both wildcards but
   <mark>object</mark>
   represents no functionality whereas <mark>Any</mark> represents no types, and as a
-  general rule avoiding <mark>Any</mark> makes for code that ages less poorly</Note
->
+  general rule avoiding <mark>Any</mark> makes for code that ages less poorly
+</Note>
 
 <Python
   source={`
@@ -910,9 +912,9 @@ def takes_collection(collection: Collection[T_Item]) -> Collection[T_Item]:
 </p>
 
 <p>
-  I recommend <a href="https://www.youtube.com/watch?v=OMPfEXIlTVE"
-    >this Sandi Metz talk</a
-  > talking about using composition to expand an API surface
+  I recommend <a href="https://www.youtube.com/watch?v=OMPfEXIlTVE">
+    this Sandi Metz talk
+  </a> talking about using composition to expand an API surface
 </p>
 
 <h2>A side note about variance</h2>
@@ -1370,9 +1372,9 @@ class Thing(Protocol[T_CO_Item]):
   the function doing the action.
 </p>
 
-<Note
-  >Note that in both these situations, we are able to represent the two sides of the
-  design coin such that the implementation is generic and the usage is not
+<Note>
+  Note that in both these situations, we are able to represent the two sides of the design
+  coin such that the implementation is generic and the usage is not
   <Python
     source={`
 import dataclasses
@@ -1626,9 +1628,10 @@ class Item:
 />
 
 <p>
-  We need a way to differentiate the two. Personally I'm not a fan of doing something like <mark
-    >class P_Item</mark
-  > and I'd rather keep the protocols as "clean" as possible to make them more natural to use
+  We need a way to differentiate the two. Personally I'm not a fan of doing something like <mark>
+    class P_Item
+  </mark> and I'd rather keep the protocols as "clean" as possible to make them more natural
+  to use
 </p>
 
 <p>
@@ -1676,10 +1679,10 @@ def make_item() -> my_amazing_code.protocols.Item:
   provide and work with
 </p>
 
-<Note
-  >To make this work without also explicitly doing a <mark
-    >from my_codebase.my_amazing_code import protocols, items</mark
-  >
+<Note>
+  To make this work without also explicitly doing a <mark>
+    from my_codebase.my_amazing_code import protocols, items
+  </mark>
   requires a <mark>__init__.py</mark> for that module that has something like
 
   <Python
@@ -1736,10 +1739,10 @@ my_amazing_code.protocols
 
 <p>
   Whereas a more "straight forward" approach would be to have all of this extra
-  information that requires an operation be defined as optional values on the <mark
-    >Project</mark
-  >. By representing these different states as different objects I remove the need to do a
-  bunch of
+  information that requires an operation be defined as optional values on the <mark>
+    Project
+  </mark>. By representing these different states as different objects I remove the need
+  to do a bunch of
   <mark>is None</mark> checks all over the place to ensure that these optional values have values.
 </p>
 

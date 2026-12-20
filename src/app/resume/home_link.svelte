@@ -44,7 +44,7 @@
 </style>
 
 <script lang="ts">
-  import avatar from '@assets/avatar.svg'
+  import avatar from '#assets/avatar.svg'
 
   interface Props {
     inline?: boolean

@@ -1,5 +1,5 @@
 import type { PageLoad } from './$types'
-import type { Post } from '@blog/meta'
+import type { Post } from '#blog/meta'
 
 export const load: PageLoad = async ({ fetch, params }) => {
   const tag = params.tag

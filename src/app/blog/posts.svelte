@@ -22,9 +22,9 @@
 </style>
 
 <script lang="ts">
-  import RSS from '@assets/brands/rss.png'
-  import type { Post } from '@blog/meta'
-  import PostSummary from '@blog/post_summary.svelte'
+  import RSS from '#assets/brands/rss.png'
+  import type { Post } from '#blog/meta'
+  import PostSummary from '#blog/post_summary.svelte'
 
   interface Props {
     base: string

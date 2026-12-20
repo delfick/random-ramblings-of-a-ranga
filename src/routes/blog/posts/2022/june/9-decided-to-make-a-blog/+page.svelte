@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Tweet from '@blog/tweet.svelte'
+  import Tweet from '#blog/tweet.svelte'
 </script>
 
 <p>Seems all the cool kids have a blog, so let's go make one of those!</p>
@@ -83,15 +83,18 @@
 <p>
   So I ended up giving up on svekyll because I couldn't quite figure it out and I used
   svelte, vite and routify by themselves. On a side note, the <a
-    href="https://svelte.dev/tutorial/basics">tutorial for svelte</a
+    href="https://svelte.dev/tutorial/basics"
   >
+    tutorial for svelte
+  </a>
   is amazing. Instantly fell in love with svelte, it's incredible. After a while I started to
   struggle to make some things work (like SSR) and I was starting to write some rather hacky
   code and so I gave up on that and decided to
   <a
     href="https://github.com/delfick/random-ramblings-of-a-ranga/commit/14354acd1a9df854dffbd0a243db379294a17f7f"
-    >convert it to sveltekit</a
-  > which took an entire day and was very worth it.
+  >
+    convert it to sveltekit
+  </a> which took an entire day and was very worth it.
 </p>
 
 <p>

@@ -1,5 +1,5 @@
-import { EmptyMeta } from '@blog/meta'
-import type { Post, BlogMeta, BlogMetaUpdater } from '@blog/meta'
+import { EmptyMeta } from '#blog/meta'
+import type { Post, BlogMeta, BlogMetaUpdater } from '#blog/meta'
 import pathParse from 'path-parse'
 
 export type Module = {

@@ -1,6 +1,6 @@
 <script lang="ts">
-  import type { Post } from '@blog/meta'
-  import PostTags from '@blog/post_tags.svelte'
+  import type { Post } from '#blog/meta'
+  import PostTags from '#blog/post_tags.svelte'
 
   interface Props {
     base: string

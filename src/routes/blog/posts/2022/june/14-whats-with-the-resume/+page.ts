@@ -1,5 +1,5 @@
-import { loader } from '@blog/meta'
-import type { BlogMeta } from '@blog/meta'
+import { loader } from '#blog/meta.ts'
+import type { BlogMeta } from '#blog/meta.ts'
 
 export const { load, _update } = loader((meta: BlogMeta): BlogMeta => {
   meta.title = "So what's with the resume layout?"

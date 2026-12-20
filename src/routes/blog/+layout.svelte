@@ -1,8 +1,8 @@
 <script lang="ts">
   import '../layout.css'
-  import PageTransition from '@app/page_transition.svelte'
-  import Nav from '@blog/nav.svelte'
-  import ThemeToggle from '@blog/theme_toggle.svelte'
+  import PageTransition from '#app/page_transition.svelte'
+  import Nav from '#blog/nav.svelte'
+  import ThemeToggle from '#blog/theme_toggle.svelte'
 
   import { page } from '$app/state'
 

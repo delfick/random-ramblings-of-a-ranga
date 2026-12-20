@@ -19,7 +19,7 @@
 </style>
 
 <script lang="ts">
-  import Emphasis from '@blog/emphasis.svelte'
+  import Emphasis from '#blog/emphasis.svelte'
 </script>
 
 <p>

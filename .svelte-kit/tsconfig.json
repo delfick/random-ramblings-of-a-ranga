@@ -1,30 +1,6 @@
 {
 	"compilerOptions": {
 		"paths": {
-			"@app": [
-				"../src/app"
-			],
-			"@app/*": [
-				"../src/app/*"
-			],
-			"@blog": [
-				"../src/app/blog"
-			],
-			"@blog/*": [
-				"../src/app/blog/*"
-			],
-			"@resume": [
-				"../src/app/resume"
-			],
-			"@resume/*": [
-				"../src/app/resume/*"
-			],
-			"@assets": [
-				"../src/assets"
-			],
-			"@assets/*": [
-				"../src/assets/*"
-			],
 			"$app/types": [
 				"./types/index.d.ts"
 			]

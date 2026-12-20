@@ -1,5 +1,5 @@
 <script lang="ts">
-  import TLDR from '@blog/tldr.svelte'
+  import TLDR from '#blog/tldr.svelte'
 
   interface Props {
     tldr: string

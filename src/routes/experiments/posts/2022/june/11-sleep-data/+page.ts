@@ -1,5 +1,5 @@
-import { loader } from '@blog/meta'
-import type { BlogMeta } from '@blog/meta'
+import { loader } from '#blog/meta'
+import type { BlogMeta } from '#blog/meta'
 
 export const { load, _update } = loader((meta: BlogMeta): BlogMeta => {
   meta.title = 'Visualization of pairs of bedtime/waketime'

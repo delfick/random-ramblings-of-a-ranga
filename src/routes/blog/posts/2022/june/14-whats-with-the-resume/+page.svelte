@@ -1,5 +1,5 @@
 <script lang="ts">
-  import LinkedIn from '@blog/links/linkedin.svelte'
+  import LinkedIn from '#blog/links/linkedin.svelte'
 </script>
 
 <p>

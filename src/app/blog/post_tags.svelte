@@ -1,5 +1,5 @@
 <script lang="ts">
-  import TagPill from '@blog/tag_pill.svelte'
+  import TagPill from '#blog/tag_pill.svelte'
 
   interface Props {
     base: string

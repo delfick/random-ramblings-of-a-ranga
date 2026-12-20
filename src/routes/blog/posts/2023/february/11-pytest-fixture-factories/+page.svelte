@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Python from '@app/prism/python.svelte'
+  import Python from '#app/prism/python.svelte'
 </script>
 
 <p>
@@ -321,8 +321,9 @@ class ReverseResult:
   manager is essentially an object that is compatible with pythons "with" syntax. The full
   documentation is over at <a
     href="https://docs.python.org/3/library/stdtypes.html#typecontextmanager"
-    >the python docs</a
   >
+    the python docs
+  </a>
   but essentially the object needs to implement <code>__enter__</code> and
   <code>__exit__</code>
 </p>

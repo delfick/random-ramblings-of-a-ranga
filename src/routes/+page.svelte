@@ -6,8 +6,8 @@
 
 <script lang="ts">
   import './layout.css'
-  import avatar from '@assets/avatar.svg'
-  import LinkedIn from '@blog/links/linkedin.svelte'
+  import avatar from '#assets/avatar.svg'
+  import LinkedIn from '#blog/links/linkedin.svelte'
   import { onMount } from 'svelte'
   import { fade } from 'svelte/transition'
 

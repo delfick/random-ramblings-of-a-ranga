@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { PageData } from './$types'
-  import Posts from '@blog/posts.svelte'
-  import TagPill from '@blog/tag_pill.svelte'
+  import Posts from '#blog/posts.svelte'
+  import TagPill from '#blog/tag_pill.svelte'
 
   interface Props {
     data: PageData
