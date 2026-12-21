@@ -23,29 +23,22 @@
 <Resume>
   <HomeLink inline />
 
-  <Title hide_overflow>Senior Software DevEx Engineer</Title>
+  <Title hide_overflow>Staff Software Engineering Shepherd</Title>
 
   <Blurb
     source={dedent`
-    I'm a senior software developer experience engineer with over 13 years of
-    industry experience (as of 2024) who is passionate about writing software
-    that ages well.
+    I'm a software engineer with over 16 years of industry experience (as of 2027)
+    who specialises in systemic software management from a developer experience perspective.
+    I am focused on the non-obvious social and cultural aspects of software development in a
+    corporate environment that enable a sustainable approach to building software.
 
-    My career has been defined by two tracks: the day to day tasks that
-    I'm assigned; and improving the technical productivity of my colleagues.
+    I have built a career where I enable others to make quality products. I have done this
+    as a developer building frameworks, as a sysadmin/cloud-engineer/SRE supporting the
+    operational needs of the product, as a senior engineer improving team processes,
+    and as a staff engineer pushing the technical culture of 100s of developers across
+    multiple timezones in a global software company.
 
-    Over this time I have worked as a Software developer before embarking
-    on a detour into the sysadmin/cloud operations space for nearly a decade
-    before returning as a developer and moving towards the devEx space.
-
-    In my career I have touched a range of problem areas including data
-    pipelines, Web services, tooling used by warehouse workers, interacting
-    with IoT hardware over local and remote networks, creation and
-    maintenance of web-based internal portals for user information, activities
-    around bringing software into deployed environments, interacting with
-    third party developers, and paying back technical debt in large codebases.
-
-    I have also developed a focus on how I work to ensure what I build
+    I have developed a focus on how I work to ensure what I build
     matches the constraints of the problems they aim to help with; and also
     don't lead to a maintenance burden over time. I have reached a level of
     seniority where I enjoy and seek out opportunities to pass on these
@@ -59,12 +52,15 @@
   />
   <ResumeSections>
     <SummaryPoints>
-      <SummaryPoint>Over 18 years experience with Python as of 2024</SummaryPoint>
-      <SummaryPoint>Over 13 years industry experience as of 2024</SummaryPoint>
+      <SummaryPoint>Over 21 years experience with Python as of 2027</SummaryPoint>
+      <SummaryPoint>Over 16 years industry experience as of 2027</SummaryPoint>
       <SummaryPoint>Over 8 years focus on server/cloud operations</SummaryPoint>
       <SummaryPoint>Extremely comfortable with Git and scripting</SummaryPoint>
-      <SummaryPoint>Experience with AWS and GCE cloud environments</SummaryPoint>
       <SummaryPoint>Well defined software philosophy and approach</SummaryPoint>
+      <SummaryPoint>
+        I am explicitly against the use of generative AI for both technical and non
+        technical parts of software development
+      </SummaryPoint>
       <SummaryPoint>
         History and interest in building tools/processes that become invaluable to my
         colleagues
@@ -74,7 +70,8 @@
         Highly pragmatic and understands when compromises need to be made
       </SummaryPoint>
       <SummaryPoint>
-        Ready and willing to call out concerns early so we can avoid problems
+        Ready, willing and able to call out concerns early so we can prevent future
+        problems
       </SummaryPoint>
     </SummaryPoints>
     <ResumeSection
@@ -82,17 +79,18 @@
       print_breakable
       title_color="#b019ae"
       source={dedent`
-    I want my job to be about enabling people. I have experience in cloud
-    infrastructure operations that has given me a strong understanding of the
-    difference between running software locally, on CI, and in a deployed
-    environment. I have lots of experience in taking a project and "shuffling"
-    the code **so that it becomes possible to expand it's feature set without
+    I want my job to be about enabling people. I am a productivity multiplier
+    with experience in both the social and technical aspects of requirements refinement,
+    software construction, and software deployment.
+
+    I have lots of experience and motivation in taking code and making it age better
+    **so that it becomes possible to expand a codebase's feature set without
     buying unmanageable technical debt**. Most of my experience is within small
     teams that have a wide range of responsibilities and I have seen the cost
-    of different leadership and prioritisation approaches.
+    of different approaches to leadership and prioritisation.
 
     I really enjoy and have passion for doing what I can to make it easier to
-    do the technical parts of our job so that my colleagues can focus on the
+    do the social and technical parts of our job so that my colleagues can focus on the
     business problem itself.
     `}
     />
@@ -100,9 +98,6 @@
       title="Approach"
       title_color="#b019ae"
       source={dedent`
-    I'm very quick at creating solutions and part of that is understanding
-    what should be built.
-
     I make a conscious effort to be available, approachable and honest.
     **Creating a good experience is not limited to creating magic code
     and throwing it over the fence!** Effectively helping users involves
@@ -110,158 +105,81 @@
     the product and knowing who in the business is appropriate to ask when
     more insight is required.
 
-    I have strong opinions about how to make software and try my best to cater
-    my methods to the way my autistic brain works. I believe that agile rituals
-    are useful tools that should be adjusted to better suit the team rather
-    than the team changed to better suit the rituals. **Context of a situation
-    will always be the most important factor in deciding how a team should
-    operate**, and a foundation of openness, honesty and good faith combined with
-    a desire to reflect and improve will always lead to a productive and happy
-    team.
+    I believe that agile rituals are useful tools that should be adjusted to better
+    suit the team rather than the team changed to better suit the rituals.
+    **Context of a situation will always be the most important factor in deciding
+    how a team should operate**, and a foundation of openness, honesty and good faith
+    combined with a desire to reflect and improve will always lead to a productive
+    and happy team.
 
     I also advocate for approaches to describing and deploying software changes
     that let us ship quality code faster and with confidence.
     `}
     />
-    <ResumeSection
-      title="Language Skills"
-      print_breakable
-      title_color="#1938b0"
-      source={dedent`
-    I'm most comfortable with Python, which I've been using for around 18
-    years. I am proficient with JavaScript and have a passable ability to create
-    web GUIs using React/Svelte/Vue.
-
-    I built applications for the cloud using Go and gRPC for most of the 5
-    years I was at LIFX.    
-
-    My background in operations work means I have a strong grasp of using bash,
-    and the terminal in general. These skills and an ability to find the right
-    tool for the job has meant that I'm known for delivering value quickly.
-
-    My time at Octopus/Kraken has been defined by a deep interest in using Python
-    in a large codebase with a focus on using static types effectively
-    and I have spent a lot of effort in developing techniques for safely refactoring
-    code.
-    `}
-    />
-    <ResumeSection
-      title="Learning Style"
-      title_color="#1938b0"
-      source={dedent`
-    I have found that **I learn best when I have a need** for the skill or
-    technology that I'm trying to gain. This means I tend not to dedicate time
-    to research just for the sake of knowledge. 
-
-    In the Photons framework I mention below, it was very clear very early
-    on that using Python async/await would be very useful and this is around
-    the time that Python 3.5 just came out. And so over those 5 years I
-    created a number of patterns and utilities for working with await/async and
-    how it behaves. This knowledge was not only fun and interesting to learn
-    but enabled me to write Photons in a way that is maintainable and scales
-    at run time.
-
-    I learnt TypeScript and modern PHP as part of uplifting old code at Papercut.
-
-    And my efforts to improve the static typing maturity at Octopus/Kraken has
-    given me a deep understanding of how to use mypy effectively. **I have a large
-    appreciation for type annotations** helping us clarify the code
-    for humans and the computer.
-
-    I find this approach lets me to get the most out of the skills I pick up;
-    and for the technologies I don't personally know it's usually easy to find
-    someone who can provide opinion or guidance.
-    `}
-    />
     <ResumeSection title="Notable examples" title_color="#228c8c" print_breakable>
+      <SubResumeSection
+        title="Cultural leadership from a technical perspective"
+        source={dedent`
+        Since late 2025 within my role as a Staff Engineer, I have transitioned my style towards focusing on
+        institutional software management over directly building tooling. 
+
+        I bring to the table a public, visible and consistent voice of reason pushing for ways of thinking that
+        focus on human collaboration, avoiding measurements that set people up to fail, work now that prevents headaches later,
+        and approaches that would reduce burnout amongst the engineers building the product.
+
+        I take care in creating boundaries for push back and reducing the fear of speaking up. I push for
+        software practises that understand the visible feature set is not the whole story, and I push for
+        initiatives that are hard to sell before the problem they would prevent becomes too difficult to fix.
+        `}
+      />
       <SubResumeSection
         title="Paying back technical debt"
         source={dedent`
         Within my role inside the internal developer experience team at Kraken
-        I have successfully led the effort to get a codebase containing millions
-        of lines of python onto the latest version of mypy. This required
-        co-ordinating and delivering a very high number of prefactors over 1.5
-        years to safely get from a very old version of mypy to the latest version.
+        I successfully led the effort to get a codebase containing millions
+        of lines of python onto the latest version of mypy and then remove all missing
+        type annotations.
 
-        This work involved also work to upgrade Django, creating a mypy plugin
-        to solve a problem that was causing many 100s of errors, making decisions
-        around what could be safely ignored and ensuring required changes to the
-        codebase were merged as we went along to mitigate risks around a "big
-        bang" change.
+        This required co-ordinating and delivering a constant stream of refactoring over
+        2.5 years. This involved work to upgrade Django, creating a mypy plugin
+        to solve a problem that was causing many 100s of errors and making decisions
+        around which parts of the transformation required more attention than other parts.
 
-        Upon reaching the latest version, the effort has turned towards using
-        the features we now have access to for the purpose of getting 100%
-        typing coverage in the codebase.
+        This transformation was delivered on schedule and without causing any breaking changes
+        along the way.
         `}
       />
       <SubResumeSection
         notoppadding
         title="Deployment Tooling"
         source={dedent`
+        The first 12 years of my career was defined by delivering tooling that many
+        people relied on so they could focus on building the product.
+
+        During my time at Octopus/Kraken I have been responsible for building
+        many useful testing utilities and self-contained frameworks that make the
+        default path for developers the correct path.
+
         A large part of my time at realcommercial.com.au was spent embedded as the
         **single person for deployment support for around 20 engineers** across
-        Melbourne and Xi'an. In this time I created three tools in particular: a
-        docker client, a cloudformation management tool, and a general aws
-        synchronisation tool built with boto.
+        Melbourne and Xi'an where I made deployment of our apps consistent across all
+        our products with a simple and straight forward system for configuration.
 
-        I used these tools to create a consistent and understandable deployment
-        pattern that let me manage a large workload and enabled my colleagues
-        to focus on what they were building instead of how to get it out the door.
-        `}
-      />
-      <SubResumeSection
-        title="Development system"
-        source={dedent`
-        Years later in my role at Papercut I developed a system that would stand
+        When I worked at Papercut I developed a system that would stand
         up the development setup for technical and non technical people who added
         to our systems. This system meant we could make changes to how the
         development system was setup and after running \`./update.sh\` users
         of the system would be able to run their local setup with those changes.
 
-        Having the ability to stand up a local system that lets the developer
-        focus on the functionality of the system without being distracted by
-        the operational reality of running code in the cloud allows a tight
-        feedback loop on making the code perform it's functional requirements.
-
-        When paired with a staging environment that clones the infrastructure of
-        production, **we can can discover and resolve the vast majority of edge
-        cases and bugs with a high level of confidence** before code sees production
-        use.
-        `}
-      />
-      <SubResumeSection
-        title="Business wide tooling"
-        source={dedent`
-        When I worked with Smart Light bulbs, my primary focus was developing
-        applications that sit in our GCP kubernetes cluster but my passion led me
-        to creating a large framework of functionality that could interact with
-        devices. **This codebase became the defacto second implementation of all
-        the functionality** in the consumer mobile apps and factory code. I also
-        built 10 applications on top of that foundation. Code from this project
-        sat in the cloud, was used by support, used in the warehouse, used by
-        sales and used by all engineer teams to interact with our devices during
-        development.
-
-        This codebase included over 137 thousand lines of python (including the
-        10 applications and over 60 thousand lines of tests) and was essentially
-        entirely written by me. There's too many features to list here
-        but I'm most proud of my "fake device" which allowed us to **emulate the
-        behaviour of different hardware/firmware** versions of the product range
-        without having specific hardware or even before firmware changes have
-        been implemented. This code also powered some basic smoke tests that
-        would constantly check that devices could connect to the cloud and be
-        controlled.
+        The most impressive developer tooling I've created was created during my time
+        at LIFX where I created a collection of functionality using Python for working
+        with the product (Smart Light bulbs) that ended up being used within the factory,
+        the cloud and within developer workflows. It became the de-facto second implementation
+        of the firmware and became invaluable to the mobile application team for debugging
+        integration issues between the mobile apps and the real firmware.
         
         I find a lot of energy and motivation in these efforts to make it easier
-        for my colleagues (and myself!) to do their jobs. I also have an open source
-        version of this project ([photons.delfick.com](https://photons.delfick.com))
-        that I own and exists on my personal github. I would use this as an
-        unofficial implementation of our LAN protocol when I interacted with our
-        third party developers as I often did on the LIFX community forums and the
-        LIFX subreddit.
-
-        Alongside this in a different code base I created and maintained a vital
-        part of the factory pipeline.
+        for my colleagues (and myself!) to do our jobs.
         `}
       />
     </ResumeSection>
