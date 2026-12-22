@@ -55,7 +55,6 @@
       <SummaryPoint>Over 21 years experience with Python as of 2027</SummaryPoint>
       <SummaryPoint>Over 16 years industry experience as of 2027</SummaryPoint>
       <SummaryPoint>Over 8 years focus on server/cloud operations</SummaryPoint>
-      <SummaryPoint>Extremely comfortable with Git and scripting</SummaryPoint>
       <SummaryPoint>Well defined software philosophy and approach</SummaryPoint>
       <SummaryPoint>
         I am explicitly against the use of generative AI for both technical and non
