@@ -23,7 +23,7 @@
   class="title {size === 0 ? '' : 'is-4'}"
   style:text-align={right ? 'right' : 'auto'}
   style:color
-  style:overflow={hide_overflow ? 'hidden' : 'auto'}
+  style:overflow={hide_overflow ? 'hidden' : null}
 >
   {@render children?.()}
 </svelte:element>
